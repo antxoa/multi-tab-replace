@@ -1,0 +1,19 @@
+{
+  "name": "multi-tab-replace",
+  "main": "./lib/multi-tab-replace",
+  "version": "1.0.0",
+  "description": "Reemplaza selección en todos los tabs abiertos",
+  "keywords": ["replace", "multi-tab", "batch"],
+  "activationHooks": [
+    "core:loaded"
+  ],
+  "activationCommands": {
+    "atom-workspace": "multi-tab-replace:replace"
+  },
+  "repository": "https://github.com/antxoa/multi-tab-replace",
+  "license": "MIT",
+  "engines": {
+    "atom": "*",
+    "pulsar": "*"
+  }
+}
